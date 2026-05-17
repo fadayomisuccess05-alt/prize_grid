@@ -1,0 +1,103 @@
+body {
+  background-color: rgb(30, 33, 32);
+  width: 100%;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  font-family: karla, sans-serif;
+  color: #fff;
+}
+.container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, auto);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.gridspan-2 {
+  grid-column: span 2;
+}
+
+.first {
+  background-color: #fff;
+  padding: 30px;
+}
+.first h1 {
+  color: rgb(43, 179, 177);
+  font-size: 1.5em;
+}
+.first > h2 {
+  color: rgb(191, 223, 50);
+  font-size: 1em;
+}
+.first p:nth-child(3) {
+  margin: 0px;
+  color: rgb(20, 20, 20);
+  opacity: 60%;
+  font-size: 0.9em;
+}
+.first p:nth-child(4) {
+  margin-top: 7px;
+  color: rgb(20, 20, 20);
+  opacity: 60%;
+  font-size: 0.9em;
+}
+.second {
+  background-color: rgb(43, 179, 177);
+  width: 250px;
+  height: 170px;
+  display: flex;
+  flex-direction: column;
+  padding: 15px 40px 40px 40px;
+
+}
+
+.second > h2 {
+  font-size: 1em;
+  margin-bottom: 0px;
+}
+.second strong {
+  font-size: 1.5em;
+  vertical-align: middle;
+}
+.second span {
+  margin-left: 5px;
+  font-size: 0.9em;
+  opacity: 50%;
+}
+.per {
+  margin-bottom: 0px;
+}
+.second p:nth-child(3) {
+  margin: 8px 0px 20px;
+  font-size: 0.95em;
+  opacity: 70%;
+}
+.second p:nth-child(4) {
+  background-color: rgb(191, 223, 50);
+  border-radius: 5px;
+  text-align: center;
+  width: 205px;
+  height: 200px;
+  padding: 10px;
+  margin: 2px 0px;
+  font-size: 0.95em;
+}
+
+.third {
+  background-color: rgb(74, 190, 189);
+  width: 250px;
+  height: 145px;
+  padding: 30px 40px 50px 40px;
+}
+.third > h2 {
+  font-size: 0.95em;
+  margin-top: 0px;
+}
+.third > p {
+  font-size: 0.85em;
+  margin: 3px 0px;
+  opacity: 50%;
+}
