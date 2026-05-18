@@ -22,7 +22,9 @@ body {
 @media screen and (max-width:450px) {
   .container {
     grid-template-columns: 300px;
-    grid-template-rows: 250px;
+    grid-template-rows: 280px;
+    border-radius: 10px;
+    overflow: hidden;
   }
   .gridspan-2 {
     /* grid-row: span 2; */
@@ -60,7 +62,7 @@ body {
   height: 170px;
   display: flex;
   flex-direction: column;
-  padding: 15px 40px 40px 40px;
+  padding: 15px 40px 40px 30px;
 
 }
 
@@ -100,7 +102,7 @@ body {
   background-color: rgb(74, 190, 189);
   width: 250px;
   height: 145px;
-  padding: 30px 40px 50px 40px;
+  padding: 30px 40px 50px 30px;
 }
 .third > h2 {
   font-size: 0.95em;
